@@ -72,4 +72,4 @@ This repo intentionally ships one self-contained app file. All UI, EXIF parsing,
 
 Released by HC2105, 2026. Coded with Gemini.
 
-> **Note:** This tool is **not** included in the Modding Tools by HC2105 portal as it is unrelated to OMSI modding.
+> **Note:** This tool is **not** included in the Modding Tools Portal by HC2105 as it is unrelated to OMSI modding.
